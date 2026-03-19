@@ -180,6 +180,7 @@ public class UserRegistration {
             }
         }
     }
+
     private void chargeFees(){
         double feeToCharge;
         if (minorAndBirthday){
